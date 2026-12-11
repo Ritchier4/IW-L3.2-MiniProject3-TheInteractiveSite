@@ -1,6 +1,6 @@
 # Directions: 
 Your task is to make this site interactive and accessible*. 
-The first section will display to the user a heart emoji thats the same color that the user picks. 
+The first section will display to the user a heart emoji thats the same color that the user picks.
 The second section is a number guessing game that the site will help the user find by saying to guess higher or lower. 
 For the third section, enter all 7 continents and the site will have an image of each of them appear as you do. 
 Lastly, use the color input to pick a color, check the checkbox to say you're not a robot, and click the button to change the website's background color.
@@ -29,7 +29,7 @@ Lastly, use the color input to pick a color, check the checkbox to say you're no
 ## What's Your Favorite Color?
 
 1. Let's begin! For this first section, we want to display a unique message to the user with a heart emoji that is the same color that the user picks. In the `script.js`, start by using `querySelector` to connect to the `IDs` belonging to the radio button input and the output section currently with the text "YOUR RADIO OUTPUT HERE". You'll have to find the `IDs` in the `index.html`.
-
+✅
 2. Then, on the radio button querySelector you created, put an addEventListener that calls a function on change, and make an arrow function for the event listener. It should look as follows:
 ```
 const radioInput = document.querySelector("#fav_color");
@@ -43,15 +43,16 @@ const displayColor = (e) => {
 
 radioInput.addEventListener('change', displayColor);
 ```
+✅
 3. In the function, set the `radioOutput` `innerHTML` to a message based on the color that has been chosen. You will need to use conditional [if and else if statements](https://www.w3schools.com/js/js_if_else.asp) to do this.
 
 - Blue - You picked blue 💙
 - Green - You picked green 💚
 - Pink - You picked pink 💕
 - Black - You picked black 🖤
-
+✅
 4. Once you have tested that all 4 buttons are working properly, delete the default text in the `index.html`.
-
+✅
 5. **Make it Accessible:** If you turn on your screen reader, notice that you can navigate through most of the section. It says the title, the radio button labels, and even the unique message. However, when you select a new button, there is no way of knowing that the new message has been updated. Add the following attributes in the element that holds the message so that screen reader knows to announce new changes: `aria-live:"polite"` and `aria-atomic="true"` Use this resource on ARIA attributes for more information.
 ```
 {
@@ -66,14 +67,15 @@ radioInput.addEventListener('change', displayColor);
 const randomNumber = getRandomInt();
 console.log(randomNumber);
 ```
+✅
 7. Open the inspector window to the console tab and notice that a random number between 1 and 100 is being printed. When you refresh the page, a different random number should appear.
-
+✅
 8. Great! Now, repeat the steps you did for the previous section:
 
 - Find the `IDs` and use `querySelector` for both the numerical input and for the output.
 - Add an event listener for the input, and
 - create an arrow function that will generate the output. If the input was 50 (for example), this function should use `innerHTML` to say *"Not 50, guess lower!"* if the correct answer is less than 50, *"Not 50, guess higher!"* if the correct answer is greater than 50, or *"Hurray! You got it! It's 50"* if the correct answer is equal to 50.
-
+✅
 9. Try this on your own first. If you're having trouble setting this up, the start of the code should look as follows:
 
 ```
@@ -92,8 +94,9 @@ const checkNumber = (e) => {
 
 numInput.addEventListener('change', checkNumber);
 ```
+✅
 10. Once you've tested that the guessing game works, and all 3 messages are being displayed, delete the starting text *"YOUR GUESSING GAME OUTPUT HERE".*
-
+✅
 11. **Make it Accessible:** When you turn on the screen reader, a similar issue occurs as before. The unique messages do not make themselves known after each change. Additionally, the previous number must be deleted before entering the next guess.
 
 - Include `aria-live="polite`" and `aria-atomic="true"` as done before. This will make the screen reader announce any changes in the output message.
@@ -102,7 +105,7 @@ numInput.addEventListener('change', checkNumber);
 ## Name All 7 Continents
 
 12. For this third section, the idea is to have the user input a continent, and un-hide or reveal the corresponding continent image. If the input is invalid then no image will be revealed. Start by adding the `class="hidden"` attribute to all 7 continent images in the `index.html`.
-
+✅
 13. Now, follow the pattern for the previous two sections as best as you can completing as much as possible until you get stuck. Once you do, read on for a bit more guidance. For now, use the `div id="sr-continent-alert"` to output a message for the user's input. If a continent, for example Asia was guessed, the message should say "Yes, Asia is a continent." For an invalid guess, like Canada, the message should say "Canada is not a continent."
 
 14. Use `e.target.value.toLowerCase();` to ensure that the user's input is always all lower cased for consistency when comparing it to correct answers. Use this [resource for more information on](https://www.w3schools.com/jsref/jsref_tolowercase.asp) `.toLowerCase()`.
