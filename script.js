@@ -7,6 +7,8 @@ const radioInput = document.querySelector("#fav_color");
 const radioOutput = document.querySelector("#radio-output");
 const numInput = document.querySelector("#num-input");
 const numOutput = document.querySelector("#num-output");
+const textInput = document.querySelector("#text-input");
+const textOutput = document.querySelector("#text-output");
 
 const displayColor = (e) => {
     //the color that was selected
