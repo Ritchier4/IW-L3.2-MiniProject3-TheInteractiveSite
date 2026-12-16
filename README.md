@@ -107,9 +107,9 @@ numInput.addEventListener('change', checkNumber);
 12. For this third section, the idea is to have the user input a continent, and un-hide or reveal the corresponding continent image. If the input is invalid then no image will be revealed. Start by adding the `class="hidden"` attribute to all 7 continent images in the `index.html`.
 ✅
 13. Now, follow the pattern for the previous two sections as best as you can completing as much as possible until you get stuck. Once you do, read on for a bit more guidance. For now, use the `div id="sr-continent-alert"` to output a message for the user's input. If a continent, for example Asia was guessed, the message should say "Yes, Asia is a continent." For an invalid guess, like Canada, the message should say "Canada is not a continent."
-
+✅
 14. Use `e.target.value.toLowerCase();` to ensure that the user's input is always all lower cased for consistency when comparing it to correct answers. Use this [resource for more information on](https://www.w3schools.com/jsref/jsref_tolowercase.asp) `.toLowerCase()`.
-
+✅
 15. Use `.classList.contains()` to [check if an element has a specific class name](https://www.w3schools.com/jsref/met_domtokenlist_contains.asp) like `class="hidden"` which would mean it is hidden. And, use `.classList.remove()` to [remove that class](https://www.w3schools.com/jsref/prop_element_classlist.asp) so that it is un-hidden or revealed.
 
 16. At this point, you should have this section working pretty nicely. See how you can make this accessible in the extensions.
