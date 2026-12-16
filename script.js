@@ -10,6 +10,27 @@ const numOutput = document.querySelector("#num-output");
 const textInput = document.querySelector("#text-input");
 const textOutput = document.querySelector("#text-output");
 
+let continents = {
+  "Antarctica" : {
+    name: 'ANTARCTICA' , 
+} ,
+  "North America" : {
+    name: 'NORTHAMERICA' , 'NORTH AMERICA',
+} ,
+  "South America" : {
+    name: 'SOUTHAMERICA' , 'SOUTH AMERICA',
+} ,
+  "Europe" : {
+    name: `EUROPE` ,
+} ,
+  "Africa" : {
+    name: `AFRICA` ,
+} ,
+  "Asia" : {
+    name: 'ASIA' ,
+} ,
+}
+
 const displayColor = (e) => {
     //the color that was selected
     const color = e.target.value;
