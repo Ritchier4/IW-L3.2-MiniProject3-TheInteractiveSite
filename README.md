@@ -111,13 +111,14 @@ numInput.addEventListener('change', checkNumber);
 14. Use `e.target.value.toLowerCase();` to ensure that the user's input is always all lower cased for consistency when comparing it to correct answers. Use this [resource for more information on](https://www.w3schools.com/jsref/jsref_tolowercase.asp) `.toLowerCase()`.
 ✅
 15. Use `.classList.contains()` to [check if an element has a specific class name](https://www.w3schools.com/jsref/met_domtokenlist_contains.asp) like `class="hidden"` which would mean it is hidden. And, use `.classList.remove()` to [remove that class](https://www.w3schools.com/jsref/prop_element_classlist.asp) so that it is un-hidden or revealed.
-
+✅
 16. At this point, you should have this section working pretty nicely. See how you can make this accessible in the extensions.
 
 # Extensions
 ## Mild
 
 - For Section 2, the number guessing game, and Section 3, "Name All 7 Continents", use `e.target.select();` in the `script.js` in the functions to highlight the input after it's entered so that the user can input a new input without having to backspace their old one.
+✅
 - The text outputs in Section 2 and 3 are really only for accessibility purposes. We need to go back and hide them from being seen, but we want a screen reader to still read it as someone navigates through the page. Go back to all the text outputs where you included `aria-live="polite"` and `aria-atomic="true"`, and add a class name `class="sr-only"`. Then, in the style.css, add the following class declaration.
 
 ```
