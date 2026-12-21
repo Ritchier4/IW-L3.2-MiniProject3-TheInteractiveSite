@@ -128,6 +128,7 @@ numInput.addEventListener('change', checkNumber);
     position: absolute; /* this is so that the text doesn't affect other elements' positioning */
 }
 ```
+
 ## Medium
 
 - *Make it Accessible:* For Section 3, the output says if the input is a continent, but doesn't say how many continents have been already entered so far, or if an input has already been entered. Change the code in the `script.js` so that the output says one of the following:
@@ -137,6 +138,8 @@ numInput.addEventListener('change', checkNumber);
     - If the input is Africa and the user has already guessed Africa: **Africa has already been selected**.
 
     *Note: Use a screen reader to check that this is working properly. The message should only say "7 out of 7" when all 7 continents have appeared on the screen.*
+
+✅
 
 - Let's connect Section 4. Input the color and change the background if the checkbox is checked. Use the following steps:
 

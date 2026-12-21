@@ -109,7 +109,7 @@ const checkContinent = (e) => {
                 //check==0 is added because the loop will keep checking throughout the whole array/list, even if it finds that an input matches a string in the list before getting to the end of the list. Updating check by making it 1 when a match is found ensures that when the loop continues checking in each item in the list, the ifelse statement for check==0 remains false. W/o this fix, the function kept saying that whatever you input is not a continent unless you input Australia/Oceania which is at the end of the list. For example, if I input europe (which is in the middle of the list), it is in the list but the next strings in the list (such as asia and ending with australia) is not Europe, overriding the result and making it say that europe is not found in the list.
                 if (continentsInputted.includes(`${continentInput}`)) {
                 
-                continentAlert.innerHTML = `<p> ${continentInput} was already found! You have found ${numFound} out of 7.</p>`;
+                    continentAlert.innerHTML = `<p> ${continentInput} was already found! You have found ${numFound} out of 7. </p>`;
                 
                 } else {
                 if(continent.name.includes(continentInput)) {
@@ -120,7 +120,7 @@ const checkContinent = (e) => {
                     continent.image.classList.remove("hidden");
                     check = 1;
 
-                    continentsInputted.push("continentInput")
+                    continentsInputted.push(continentInput)
                     console.log(continentsInputted)
 
                     textInput.select();
@@ -129,7 +129,7 @@ const checkContinent = (e) => {
                 }
 
                 if(numFound === 7) {
-                    continentAlert.innerHTML = `<p> You have found all of the continents! You are a smart cookie!</p>`
+                    continentAlert.innerHTML = `<p> You have found all of the continents! You are a smart cookie! 🍪</p>`
                 }
                 }  
 
@@ -140,3 +140,12 @@ const checkContinent = (e) => {
 }
 
 textInput.addEventListener('change', checkContinent);
+
+const colorInput = document.querySelector("#color");
+const checkbox = document.querySelector("#human");
+const submit = document.querySelector("#submit");
+const body = document.querySelector("body");
+
+const changeBackground = (e) => {
+    e.preventDefault()
+}
