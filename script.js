@@ -145,7 +145,19 @@ const colorInput = document.querySelector("#color");
 const checkbox = document.querySelector("#human");
 const submit = document.querySelector("#submit");
 const body = document.querySelector("body");
+const bgColorAlert = document.querySelector("#bgColor-Alert");
 
 const changeBackground = (e) => {
     e.preventDefault()
+    let color = colorInput.value
+
+    if (checkbox.checked) {
+        body.style.background = color;
+        bgColorAlert.innerHTML = `<p> Background color successfully changed to ${color} </p>`
+    }
+    else {
+        bgColorAlert.innerHTML = `<p> Background color not changed. Please select, 'I'm not a robot'. </p>`
+    }
 }
+
+submit.addEventListener('click', changeBackground);

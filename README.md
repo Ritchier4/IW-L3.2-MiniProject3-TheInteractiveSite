@@ -150,6 +150,8 @@ numInput.addEventListener('change', checkNumber);
         - uses `.checked` [(See Resource)](https://www.w3schools.com/jsref/prop_checkbox_checked.asp) to see if the "I'm not a Robot*" checkbox is checked. If it is...
         - set the `body.style.background` [(See Resource)](https://softauthor.com/change-background-color-javascript/) to the inputted value.
 
+✅
+
 ##Spicy
 
 - **Make it Accessible:** Add a `div` in the `index.html` for a text output for section 4 similar to the other 3 sections, and include an ID, the aria properties, and the `sr-only` class. In the `script.js`, change the code so that when the button is pressed, one of the following messages appear:
@@ -159,3 +161,4 @@ numInput.addEventListener('change', checkNumber);
 
 **Note:** `sr-only` hides the message, so consider starting without the class name, and adding it once its working properly. Use a screen reader to ensure that this section is accessible.
 
+✅
